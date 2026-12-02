@@ -319,15 +319,15 @@ export default async function PigmentDetailPage({
               <p className="mt-3 text-xs text-earth-500 leading-relaxed">
                 Status last checked on {REGULATORY_REVIEWED_ON} against the
                 sources above. The Japan entries were checked one by one in the
-                JSFA Food Additives Codex and carry its entry numbers. For
-                Korea, seven pigments were confirmed against the MFDS food
-                additive code — two of them from the Korean text published in
-                the WTO notification — and the rest are marked as not
-                confirmed, because MFDS publishes its list as notices that
-                cannot be checked entry by entry from the public page. A
-                secondary source is marked as one; the authority is always the
-                MFDS food additive code. Ask us for the market confirmation
-                before you ship.
+                JSFA Food Additives Codex and carry its entry numbers. The
+                Korea entries were read one by one in the official English
+                edition of the MFDS Food Additives Code — Notice No. 2023-60
+                of 20 September 2023 — and carry the MFDS entry name and the
+                page it is on, because MFDS names its natural colourants after
+                their source. The pigments that have no entry of their own in
+                that code are marked as not confirmed rather than as permitted.
+                The authority is always the MFDS food additive code. Ask us for
+                the market confirmation before you ship.
               </p>
             </section>
           </div>

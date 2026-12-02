@@ -3,13 +3,23 @@
     "eu": "E 100 - authorised (colour)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA008900)",
-    "korea": "Permitted - MFDS standards (use standards apply)",
+    "korea": "Permitted - MFDS standards (Curcumin, INS 100(i) and 100(ii), Code p.276)",
     "euENumber": "E 100",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-index-curcumin"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -22,13 +32,23 @@
     "eu": "E 162 - authorised (colour)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA047100)",
-    "korea": "Permitted - MFDS standards (use standards apply)",
+    "korea": "Permitted - MFDS standards (Beet Red, INS 162, Code p.98)",
     "euENumber": "E 162",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-index-beet-red"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -41,13 +61,24 @@
     "eu": "E 140 - authorised (colour)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA021500)",
-    "korea": "Permitted - MFDS standards (copper chlorophyll listed; use standards apply)",
+    "korea": "Permitted - MFDS standards (Chlorophyll, INS 140, Code p.244; Copper Chlorophyll INS 141(i) p.266 and Potassium Copper Chlorophyllin INS 141(ii) p.850)",
     "euENumber": "E 140",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-wto-772"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex",
+        "kr-wto-772"
+      ]
     },
     "verified": {
       "eu": true,
@@ -60,13 +91,23 @@
     "eu": "E 163 - authorised (colour)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA051600)",
-    "korea": "Permitted - MFDS standards (use standards apply)",
+    "korea": "Permitted - MFDS standards (source-named entries: Grape Skin Extract INS 163(ii) p.510, Black Carrot Extract INS 163(vi) p.113, Purple Sweet Potato Color INS 163 p.905, Red Radish Color INS 163 p.911, Red Cabbage Color INS 163(v) p.910)",
     "euENumber": "E 163",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-index-grape-skin"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -79,13 +120,24 @@
     "eu": "E 160a - authorised (colour)",
     "us": "FDA GRAS; colour additive 21 CFR 73.315 (corn endosperm oil)",
     "japan": "Listed - JSFA (existing additive, FA044300)",
-    "korea": "Permitted - MFDS standards (use standards apply)",
+    "korea": "Permitted - MFDS standards (Carotene, INS 160a(ii) and 160a(iv), Code p.212; β-Carotene, INS 160a(i) and 160a(iii), Code p.214)",
     "euENumber": "E 160a",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory", "us-73-315"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-index-beta-carotene"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory",
+        "us-73-315"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -98,71 +150,115 @@
     "eu": "E 160c - authorised (colour)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA040400)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Oleoresin Paprika, INS 160c, Code p.744)",
     "euENumber": "E 160c",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "saffron": {
     "eu": "No E number - not an authorised additive (saffron is a spice, not an additive)",
     "us": "FDA GRAS",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Saffron Color, Code p.917)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "lutein-plant": {
     "eu": "E 161b - authorised (colour)",
     "us": "FDA GRAS; colour additive 21 CFR 73.295 (Tagetes marigold meal and extract)",
     "japan": "Listed - JSFA (existing additive, FA058700)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Tagetes Extract, INS 161b(ii), Code p.1071)",
     "euENumber": "E 161b",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory", "us-73-295"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory",
+        "us-73-295"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "astaxanthin": {
     "eu": "Not an authorised EU food colour - authorised as a novel food for supplements (Reg. (EU) 2015/2283) and as a feed additive",
     "us": "FDA GRAS - GRAS Notice 580 (Haematococcus pluvialis extract); colour additive 21 CFR 73.35 (salmonid feed)",
     "japan": "Listed - JSFA (existing additive, FA055800)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no entry of its own in the MFDS Food Additives Code; astaxanthin appears only inside the definition of Phaffia Color)",
     "euENumber": null,
     "usGRN": "580",
     "sources": {
-      "eu": ["eu-novel-food", "eu-union-list", "eu-annex-ii"],
-      "us": ["us-gras-580", "us-73-35"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-novel-food",
+        "eu-union-list",
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-580",
+        "us-73-35"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -175,33 +271,57 @@
     "eu": "Authorised as a novel food in the EU - not a food colour (E 161j covers Haematococcus astaxanthin only)",
     "us": "Colour additive 21 CFR 73.355 (Phaffia yeast, animal feed); GRAS for human food use",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Phaffia Color, Code p.780)",
     "euENumber": null,
-    "mentions": ["E 161j"],
+    "mentions": [
+      "E 161j"
+    ],
     "sources": {
-      "eu": ["eu-union-list", "eu-annex-ii"],
-      "us": ["us-73-355"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-union-list",
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-73-355"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "beta-carotene-fermentation": {
     "eu": "E 160a - authorised (colour)",
     "us": "FDA GRAS; colour additive 21 CFR 73.315 (corn endosperm oil)",
     "japan": "Listed - JSFA (designated additive, FA015000)",
-    "korea": "Permitted - MFDS standards (use standards apply)",
+    "korea": "Permitted - MFDS standards (β-Carotene, INS 160a(i) and 160a(iii), Code p.214 - the entry covers the Blakeslea trispora fermentation route)",
     "euENumber": "E 160a",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory", "us-73-315"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-index-beta-carotene"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory",
+        "us-73-315"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -214,13 +334,24 @@
     "eu": "E 161b - authorised (colour)",
     "us": "FDA GRAS; colour additive 21 CFR 73.295 (Tagetes marigold meal and extract)",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (lutein is carried only under source-named entries, Alfalfa Extract INS 161b p.33 and Tagetes Extract INS 161b(ii) p.1071; the Chlorella vulgaris route has no entry of its own)",
     "euENumber": "E 161b",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory", "us-73-295"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory",
+        "us-73-295"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -233,13 +364,24 @@
     "eu": "Not authorised for food - medicinal products only (E 161g)",
     "us": "Colour additive 21 CFR 73.1075 and 73.75 (food NTE 30 mg/lb, drugs, animal feed)",
     "japan": "Listed - JSFA (designated additive, FA015750)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no canthaxanthin entry in the MFDS Food Additives Code)",
     "euENumber": "E 161g",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-73-1075", "us-73-75"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-73-1075",
+        "us-73-75"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -252,13 +394,21 @@
     "eu": "Not authorised as an EU food colour - food ingredient and supplement use",
     "us": "FDA GRAS (self-affirmed)",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no torularhodin entry in the MFDS Food Additives Code)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
+      "eu": [
+        "eu-annex-ii"
+      ],
       "us": [],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -271,33 +421,56 @@
     "eu": "No E number - not an authorised additive (E 160c is paprika extract)",
     "us": "FDA GRAS (citrinin-free grades)",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Monascus Color, Code p.709)",
     "euENumber": null,
-    "mentions": ["E 160c"],
+    "mentions": [
+      "E 160c"
+    ],
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "arpink-red": {
     "eu": "Authorised as a novel food in the EU - Arpink red (monascin and ankaflavin)",
     "us": "FDA GRAS",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no Arpink Red entry in the MFDS Food Additives Code)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-union-list", "eu-novel-food"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-union-list",
+        "eu-novel-food"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -310,51 +483,81 @@
     "eu": "Colouring food - no E number (not an authorised additive; the enrichment factor of the extraction decides)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA035400)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Spirulina Color, Code p.1051)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "phycoerythrin": {
     "eu": "Not authorised as an EU food colour - no E number",
     "us": "FDA GRAS",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Laver Color, Code p.612)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "violaxanthin": {
     "eu": "Not authorised as an EU food colour - food ingredient and supplement use",
     "us": "FDA GRAS",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no violaxanthin entry in the MFDS Food Additives Code)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -367,14 +570,27 @@
     "eu": "Not authorised as a food colour - food ingredient and supplement use (E 161h is not an authorised colour)",
     "us": "FDA GRAS; colour additive 21 CFR 73.352 (Paracoccus pigment)",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Not confirmed - MFDS standards (no zeaxanthin entry in the MFDS Food Additives Code)",
     "euENumber": null,
-    "mentions": ["E 161h"],
+    "mentions": [
+      "E 161h"
+    ],
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory", "us-73-352"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory",
+        "us-73-352"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
@@ -387,51 +603,83 @@
     "eu": "Colouring food - no E number (not an authorised additive; the enrichment factor of the extraction decides)",
     "us": "FDA GRAS",
     "japan": "Listed - JSFA (existing additive, FA035400)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Spirulina Color, Code p.1051)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-gras-inventory"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-gras-inventory"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "iron-oxide": {
     "eu": "E 172 - authorised only in specific foods (conditions apply; no longer a general food colour)",
     "us": "Colour additive 21 CFR 73.200 (synthetic iron oxides)",
     "japan": "Listed - JSFA (ferric oxide, designated additive, FA027200)",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Iron Oxides, INS 172(i) black, 172(ii) red and 172(iii) yellow, Code p.569; Iron Sesquioxide, INS 172(ii), Code p.571)",
     "euENumber": "E 172",
     "sources": {
-      "eu": ["eu-annex-ii"],
-      "us": ["us-73-200"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-73-200"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   },
   "titanium-dioxide": {
     "eu": "Not authorised for food since 7 Aug 2022 (Reg. (EU) 2022/63) - medicinal use only",
     "us": "Colour additive exempt from certification - 21 CFR 73.575 (food); not GRAS",
     "japan": "Listed - JSFA (designated additive, FA043700)",
-    "korea": "Permitted - MFDS standards (restricted to specific food categories)",
+    "korea": "Permitted - MFDS standards (Titanium dioxide, INS 171, Code p.1099 - the use standard is limited to specific food categories)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-2022-63", "eu-annex-ii"],
-      "us": ["us-73-575"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex", "kr-wto-772", "kr-index-titanium-dioxide"]
+      "eu": [
+        "eu-2022-63",
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-73-575"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex",
+        "kr-wto-772"
+      ]
     },
     "verified": {
       "eu": true,
@@ -444,19 +692,31 @@
     "eu": "Not an authorised EU food colour - CI 77019 is a cosmetic colour (Reg. (EC) 1223/2009)",
     "us": "Colour additive exempt from certification - 21 CFR 73.350 and 73.1496 (mica)",
     "japan": "Not listed - JSFA",
-    "korea": "Not confirmed - MFDS standards",
+    "korea": "Permitted - MFDS standards (Potassium Aluminium Silicate-Based Pearlescent Pigments, INS 176(i), 176(ii) and 176(iii), Code p.465)",
     "euENumber": null,
     "sources": {
-      "eu": ["eu-cosmetics", "eu-annex-ii"],
-      "us": ["us-73-350", "us-73-1496"],
-      "japan": ["jp-codex"],
-      "korea": ["kr-mfds", "kr-codex"]
+      "eu": [
+        "eu-cosmetics",
+        "eu-annex-ii"
+      ],
+      "us": [
+        "us-73-350",
+        "us-73-1496"
+      ],
+      "japan": [
+        "jp-codex"
+      ],
+      "korea": [
+        "kr-mfds-code-en",
+        "kr-mfds",
+        "kr-codex"
+      ]
     },
     "verified": {
       "eu": true,
       "us": true,
       "japan": true,
-      "korea": false
+      "korea": true
     }
   }
 }

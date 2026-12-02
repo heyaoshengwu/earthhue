@@ -47,7 +47,12 @@ Rules:
      stays visible instead of quietly disappearing.
   P. A source is cited in the jurisdiction it belongs to.
   Q. The editorial copy agrees with the table: what the table says about
-     Japan and Korea is what the prose says too.
+     Japan and Korea is what the prose says too. A Korea status that is not
+     confirmed may still be explained in the copy, but only as a gap - the
+     copy may not claim a Korean listing the table does not carry.
+  R. A Korea status is tied to the instrument it was read from: a status that
+     claims a listing names the MFDS entry and the page it is on, and a status
+     that does not claim one says what is missing.
 
 Exit code 0 means clean, 1 means something was found.
 """
@@ -189,6 +194,65 @@ INSTRUMENT = re.compile(
 )
 
 PLACEHOLDERS = {"", "-", "n/a", "na", "tbd", "todo", "unknown", "none", "?"}
+
+# The MFDS entry each Korea status was read from, out of the official English
+# edition of the Food Additives Code (Notice No. 2023-60 of 20 September
+# 2023). The MFDS names the natural colourants after their source, so they are
+# not always the commercial name of the pigment.
+MFDS_ENTRIES = {
+    "curcumin": ["Curcumin"],
+    "beet-red": ["Beet Red"],
+    "chlorophyll": ["Chlorophyll"],
+    "anthocyanin": ["Grape Skin Extract", "Black Carrot Extract",
+                    "Purple Sweet Potato Color", "Red Radish Color",
+                    "Red Cabbage Color"],
+    "carotenoid": ["Carotene", "β-Carotene"],
+    "paprika-oleoresin": ["Oleoresin Paprika"],
+    "saffron": ["Saffron Color"],
+    "lutein-plant": ["Tagetes Extract"],
+    "astaxanthin": [],
+    "astaxanthin-synthetic-biological": ["Phaffia Color"],
+    "beta-carotene-fermentation": ["β-Carotene"],
+    "lutein-fermentation": ["Alfalfa Extract", "Tagetes Extract"],
+    "canthaxanthin": [],
+    "torularhodin": [],
+    "monascus-red": ["Monascus Color"],
+    "arpink-red": [],
+    "phycocyanin": ["Spirulina Color"],
+    "phycoerythrin": ["Laver Color"],
+    "violaxanthin": [],
+    "zeaxanthin-microbial": [],
+    "spirulina-blue": ["Spirulina Color"],
+    "iron-oxide": ["Iron Oxides", "Iron Sesquioxide"],
+    "titanium-dioxide": ["Titanium dioxide"],
+    "mica-pearl": ["Potassium Aluminium Silicate-Based Pearlescent Pigments"],
+}
+
+# A Korean listing claimed in the editorial copy. The table says what Korea
+# permits; the copy may not say more than the table.
+KOREA_CLAIM = re.compile(
+    r"Korea[^.]{0,80}\b(?:lists?|listed|permits?|permitted|authorises?|authorised|"
+    r"allows?|allowed|approves?|approved)\b"
+    r"|\b(?:listed|permitted|authorised|approved|allowed)\s+in\s+Korea\b",
+    re.I,
+)
+
+# Wording that marks a Korean status as a gap rather than a listing.
+KOREA_GAP = re.compile(
+    r"\bno\b[^.]{0,60}?\bentr(?:y|ies)\b"
+    r"|not confirmed|could not be confirmed|does not carry|carries no|has no\b",
+    re.I,
+)
+
+# The same gap wording, used inside the table itself. The prefix of a Korea
+# status ("Not confirmed - MFDS standards") is stripped before this runs, so
+# that a status which says nothing beyond the prefix does not pass as an
+# explanation.
+STATUS_GAP = re.compile(
+    r"\bno\b[^.]{0,60}?\bentr(?:y|ies)\b"
+    r"|does not carry|carries no|has no\b",
+    re.I,
+)
 
 
 def normalise_e(token):
@@ -407,8 +471,38 @@ def check(regulations, sources, pigments, content):
         if korea.startswith("Permitted"):
             if "Korea" not in block:
                 bad(pigment, "Q", "Korea is permitted in the table but the copy does not mention it")
-        elif "Korea" in block:
-            bad(pigment, "Q", "Korea is not confirmed in the table but the copy still claims it")
+        else:
+            claim = KOREA_CLAIM.search(block)
+            if claim:
+                bad(
+                    pigment,
+                    "Q",
+                    "Korea is not confirmed in the table but the copy claims a listing: "
+                    + repr(claim.group(0)),
+                )
+            if "Korea" in block and not KOREA_GAP.search(block):
+                bad(pigment, "Q", "the copy mentions Korea without saying that the status is a gap")
+
+    # R. a Korea status is tied to the instrument it was read from
+    for pigment, entry in regulations.items():
+        korea = entry.get("korea") or ""
+        expected = MFDS_ENTRIES.get(pigment)
+        if expected is None:
+            bad(pigment, "R", "the MFDS entry this Korea status was read from is not registered")
+        elif korea.startswith("Permitted"):
+            if not any(name in korea for name in expected):
+                bad(
+                    pigment,
+                    "R",
+                    "the Korea status does not name the MFDS entry it was read from "
+                    f"({expected[0]})",
+                )
+            if not re.search(r"p\.\d+", korea):
+                bad(pigment, "R", "the Korea status does not carry a page of the MFDS code")
+        elif not STATUS_GAP.search(
+            re.sub(r"^Not confirmed\s*-\s*MFDS standards\s*", "", korea, flags=re.I)
+        ):
+            bad(pigment, "R", "the Korea status does not say why it is not confirmed")
 
     return findings, advisories
 

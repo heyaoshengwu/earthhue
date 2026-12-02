@@ -34,10 +34,10 @@ export interface PigmentRegulations {
  * against its sources. It is shown on the pigment pages, so a buyer can tell
  * how fresh a status is rather than assuming it.
  */
-export const REGULATORY_REVIEWED_ON = "24 November 2026";
+export const REGULATORY_REVIEWED_ON = "2 December 2026";
 
 /** The same review date in the format the structured data wants. */
-export const REGULATORY_REVIEWED_ISO = "2026-11-24";
+export const REGULATORY_REVIEWED_ISO = "2026-12-02";
 
 export interface Pigment {
   id: string;

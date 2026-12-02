@@ -155,45 +155,16 @@
     "url": "https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%8B%9D%ED%92%88%EC%B6%94%EA%B0%80%EB%AC%BC%EC%9D%98%EA%B8%B0%EC%A4%80%EB%B0%8F%EA%B7%9C%EA%B2%85",
     "scope": "korea"
   },
+  "kr-mfds-code-en": {
+    "label": "MFDS Food Additives Code (English)",
+    "detail": "Food Additives Code, Ministry of Food and Drug Safety Notice No. 2023-60 of 20 September 2023 - the official English edition published by MFDS, 1,688 pages: Part II the specifications for each additive, Part III the standards for use",
+    "url": "https://www.mfds.go.kr/eng/brd/m_15/down.do?brd_id=eng0001&seq=72439&data_tp=A&file_seq=1",
+    "scope": "korea"
+  },
   "kr-wto-772": {
     "label": "WTO SPS G/SPS/N/KOR/772",
     "detail": "Korean notice G/SPS/N/KOR/772 of 31 January 2023 revising the food additive standards — the attachment carries the Korean text of the revised use standards, including 이산화티타늄 (titanium dioxide) and 동클로로필 (copper chlorophyll)",
     "url": "https://members.wto.org/crnattachments/2023/SPS/KOR/23_0792_00_x.pdf",
     "scope": "korea"
-  },
-  "kr-index-curcumin": {
-    "label": "Korean status (secondary index)",
-    "detail": "Secondary index of the Korean food additive code — Part III, standards for use, for curcumin. Not an official publication; the authority is the MFDS food additive code",
-    "url": "https://foodadditiveindex.com/additives/curcumin",
-    "scope": "korea",
-    "tier": "secondary"
-  },
-  "kr-index-beet-red": {
-    "label": "Korean status (secondary index)",
-    "detail": "Secondary index of the Korean food additive code — Part III, standards for use, for beet red. Not an official publication; the authority is the MFDS food additive code",
-    "url": "https://foodadditiveindex.com/additives/beet-red",
-    "scope": "korea",
-    "tier": "secondary"
-  },
-  "kr-index-grape-skin": {
-    "label": "Korean status (secondary index)",
-    "detail": "Secondary index of the Korean food additive code — Part III, standards for use, for grape skin extract. Not an official publication; the authority is the MFDS food additive code",
-    "url": "https://foodadditiveindex.com/additives/grape-skin-extract",
-    "scope": "korea",
-    "tier": "secondary"
-  },
-  "kr-index-beta-carotene": {
-    "label": "Korean status (secondary index)",
-    "detail": "Secondary index of the Korean food additive code — Part III, standards for use, for beta-carotene. Not an official publication; the authority is the MFDS food additive code",
-    "url": "https://foodadditiveindex.com/additives/beta-carotene",
-    "scope": "korea",
-    "tier": "secondary"
-  },
-  "kr-index-titanium-dioxide": {
-    "label": "Korean status (secondary index)",
-    "detail": "Secondary index of the Korean food additive code — Part III, standards for use, for titanium dioxide. Not an official publication; the authority is the MFDS food additive code",
-    "url": "https://foodadditiveindex.com/additives/titanium-dioxide",
-    "scope": "korea",
-    "tier": "secondary"
   }
 }
